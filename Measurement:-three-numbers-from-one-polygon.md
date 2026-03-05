@@ -242,117 +242,18 @@ function should simply do what it advertises and (ideally) be consistent
 within its own context. Declarations of what is correct without
 significantly more context are specious, at best.
 
-## Session info
+## Versions
 
 ``` r
-sessioninfo::session_info()
-#> ─ Session info ────────────────────────────────────────────────────────────────────────────────
-#>  setting  value
-#>  version  R version 4.5.2 (2025-10-31)
-#>  os       Ubuntu 22.04.5 LTS
-#>  system   x86_64, linux-gnu
-#>  ui       RStudio
-#>  language (EN)
-#>  collate  en_AU.UTF-8
-#>  ctype    en_AU.UTF-8
-#>  tz       Etc/UTC
-#>  date     2026-03-05
-#>  rstudio  2025.05.0+496 Mariposa Orchid (server)
-#>  pandoc   3.4 @ /usr/lib/rstudio-server/bin/quarto/bin/tools/x86_64/ (via rmarkdown)
-#> 
-#> ─ Packages ────────────────────────────────────────────────────────────────────────────────────
-#>  package       * version    date (UTC) lib source
-#>  bslib           0.9.0      2025-01-30 [2] CRAN (R 4.5.0)
-#>  cachem          1.1.0      2024-05-16 [2] CRAN (R 4.4.0)
-#>  callr           3.7.6      2024-03-25 [2] CRAN (R 4.3.3)
-#>  class           7.3-23     2025-01-01 [4] CRAN (R 4.4.2)
-#>  classInt        0.4-11     2025-01-08 [2] CRAN (R 4.5.0)
-#>  cli             3.6.5      2025-04-23 [1] CRAN (R 4.5.2)
-#>  codetools       0.2-19     2023-02-01 [4] CRAN (R 4.2.2)
-#>  crayon          1.5.3      2024-06-20 [2] CRAN (R 4.4.1)
-#>  curl            7.0.0      2025-08-19 [2] CRAN (R 4.5.1)
-#>  DBI             1.2.3      2024-06-02 [2] CRAN (R 4.4.1)
-#>  desc            1.4.3      2023-12-10 [2] CRAN (R 4.3.2)
-#>  devtools        2.4.5      2022-10-11 [2] CRAN (R 4.3.2)
-#>  digest          0.6.39     2025-11-19 [2] CRAN (R 4.5.1)
-#>  downlit         0.4.3      2023-06-29 [2] CRAN (R 4.3.2)
-#>  e1071           1.7-17     2025-12-18 [2] CRAN (R 4.5.1)
-#>  ellipsis        0.3.2      2021-04-29 [2] CRAN (R 4.3.2)
-#>  evaluate        1.0.5      2025-08-27 [2] CRAN (R 4.5.1)
-#>  fansi           1.0.6      2023-12-08 [2] CRAN (R 4.3.2)
-#>  fastmap         1.2.0      2024-05-15 [2] CRAN (R 4.4.0)
-#>  fs              1.6.6      2025-04-12 [2] CRAN (R 4.5.0)
-#>  geographiclib * 0.4.9001   2026-02-27 [1] local
-#>  gh              1.4.0      2023-02-22 [2] CRAN (R 4.3.2)
-#>  gitcreds        0.1.2      2022-09-08 [2] CRAN (R 4.3.2)
-#>  glue            1.8.0      2024-09-30 [1] CRAN (R 4.5.2)
-#>  htmltools       0.5.9      2025-12-04 [1] CRAN (R 4.5.1)
-#>  htmlwidgets     1.6.4      2023-12-06 [2] CRAN (R 4.3.2)
-#>  httpuv          1.6.16     2025-04-16 [2] CRAN (R 4.5.1)
-#>  httr            1.4.7      2023-08-15 [2] CRAN (R 4.3.2)
-#>  httr2           1.2.2      2025-12-08 [2] CRAN (R 4.5.1)
-#>  jquerylib       0.1.4      2021-04-26 [2] CRAN (R 4.3.2)
-#>  jsonlite        2.0.0      2025-03-27 [2] CRAN (R 4.5.0)
-#>  KernSmooth      2.23-26    2025-01-01 [4] CRAN (R 4.4.2)
-#>  knitr           1.51       2025-12-20 [1] CRAN (R 4.5.1)
-#>  later           1.4.4      2025-08-27 [2] CRAN (R 4.5.1)
-#>  lifecycle       1.0.5      2026-01-08 [1] CRAN (R 4.5.1)
-#>  lwgeom          0.2-14     2024-02-21 [2] CRAN (R 4.5.1)
-#>  magrittr        2.0.4      2025-09-12 [2] CRAN (R 4.5.1)
-#>  maps            3.4.1.1    2023-11-03 [2] CRAN (R 4.3.2)
-#>  memoise         2.0.1      2021-11-26 [2] CRAN (R 4.3.2)
-#>  mime            0.13       2025-03-17 [2] CRAN (R 4.5.0)
-#>  miniUI          0.1.1.1    2018-05-18 [2] CRAN (R 4.3.2)
-#>  otel            0.2.0      2025-08-29 [2] CRAN (R 4.5.1)
-#>  pillar          1.11.1     2025-09-17 [2] CRAN (R 4.5.1)
-#>  pkgbuild        1.4.8      2025-05-26 [2] CRAN (R 4.5.0)
-#>  pkgconfig       2.0.3      2019-09-22 [2] CRAN (R 4.3.2)
-#>  pkgdown         2.0.7      2022-12-14 [2] CRAN (R 4.3.2)
-#>  pkgload         1.4.0      2024-06-28 [2] CRAN (R 4.5.0)
-#>  processx        3.8.6      2025-02-21 [2] CRAN (R 4.5.0)
-#>  profvis         0.3.8      2023-05-02 [2] CRAN (R 4.3.2)
-#>  promises        1.5.0      2025-11-01 [2] CRAN (R 4.5.1)
-#>  proxy           0.4-29     2025-12-29 [2] CRAN (R 4.5.1)
-#>  ps              1.9.1      2025-04-12 [2] CRAN (R 4.5.0)
-#>  purrr           1.2.1      2026-01-09 [2] CRAN (R 4.5.1)
-#>  R6              2.6.1      2025-02-15 [2] CRAN (R 4.4.2)
-#>  ragg            1.4.0      2025-04-10 [2] CRAN (R 4.5.1)
-#>  rappdirs        0.3.4      2026-01-17 [2] CRAN (R 4.5.1)
-#>  Rcpp            1.1.1      2026-01-10 [2] CRAN (R 4.5.1)
-#>  remotes         2.5.0      2024-03-17 [2] CRAN (R 4.4.2)
-#>  rlang           1.1.7      2026-01-09 [2] CRAN (R 4.5.1)
-#>  rmarkdown       2.30       2025-09-28 [1] CRAN (R 4.5.1)
-#>  rprojroot       2.1.1      2025-08-26 [2] CRAN (R 4.5.1)
-#>  rstudioapi      0.18.0     2026-01-16 [1] CRAN (R 4.5.2)
-#>  s2              1.1.9      2025-05-23 [2] CRAN (R 4.5.0)
-#>  sass            0.4.10     2025-04-11 [2] CRAN (R 4.5.0)
-#>  sessioninfo     1.2.2      2021-12-06 [2] CRAN (R 4.3.2)
-#>  sf            * 1.0-25     2026-02-12 [1] local
-#>  shiny           1.11.1     2025-07-03 [2] CRAN (R 4.5.1)
-#>  stringi         1.8.7      2025-03-27 [2] CRAN (R 4.5.1)
-#>  stringr         1.6.0      2025-11-04 [2] CRAN (R 4.5.1)
-#>  systemfonts     1.2.3      2025-04-30 [2] CRAN (R 4.5.1)
-#>  terra         * 1.8-97     2026-02-12 [1] local
-#>  textshaping     0.3.7      2023-10-09 [2] CRAN (R 4.3.2)
-#>  tibble          3.3.1      2026-01-11 [2] CRAN (R 4.5.1)
-#>  units           1.0-0      2025-10-09 [2] CRAN (R 4.5.2)
-#>  urlchecker      1.0.1      2021-11-30 [2] CRAN (R 4.3.2)
-#>  usethis         2.2.2      2023-07-06 [2] CRAN (R 4.3.2)
-#>  vctrs           0.7.1      2026-01-23 [2] CRAN (R 4.5.2)
-#>  whisker         0.4.1      2022-12-05 [2] CRAN (R 4.3.2)
-#>  withr           3.0.2      2024-10-28 [1] CRAN (R 4.5.2)
-#>  wk              0.9.4.9000 2026-01-06 [2] Github (paleolimbot/wk@c4c68b1)
-#>  xfun            0.55       2025-12-16 [1] CRAN (R 4.5.1)
-#>  xml2            1.5.2      2026-01-17 [2] CRAN (R 4.5.1)
-#>  xtable          1.8-4      2019-04-21 [2] CRAN (R 4.3.2)
-#>  yaml            2.3.12     2025-12-10 [1] CRAN (R 4.5.1)
-#> 
-#>  [1] /perm_storage/home/mdsumner/R/x86_64-pc-linux-gnu-library/4.5
-#>  [2] /usr/local/lib/R/site-library
-#>  [3] /usr/lib/R/site-library
-#>  [4] /usr/lib/R/library
-#> 
-#> ───────────────────────────────────────────────────────────────────────────────────────────────
+R.version.string
+#> [1] "R version 4.5.2 (2025-10-31)"
+
+packageVersion("geographiclib")
+#> [1] '0.4.9001'
+packageVersion("terra")
+#> [1] '1.8.97'
+packageVersion("sf")
+#> [1] '1.0.25'
 ```
 
 ------------------------------------------------------------------------
